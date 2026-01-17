@@ -1,0 +1,37 @@
+# Frieren-safada<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Olha só isso 😄</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background-color: #0f0f0f;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    img {
+      max-width: 92vw;
+      max-height: 92vh;
+      object-fit: contain;
+      border-radius: 12px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.7);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 
+    Mude apenas esta linha abaixo com o link da sua imagem
+    Exemplos de onde pegar link direto:
+    • Imgur (clique com botão direito → Copiar link da imagem)
+    • Discord (copiar link da imagem)
+    • Google Drive (compartilhar → copiar link e trocar final por =download ou usar ferramenta de link direto)
+  -->
+  <img src="https://i.imgur.com/8m3example.jpg" alt="imagem especial">
+
+</body>
+</html>
